@@ -1,0 +1,50 @@
+# Customer Management System
+
+A simple Laravel-based Customer Management System that provides REST API endpoints and a web interface for managing customer records.
+
+## Features
+
+* Create Customer
+* View All Customers
+* View Customer Details
+* Update Customer
+* Delete Customer
+* Input Validation
+* RESTful API
+
+## Technologies
+
+* Laravel 12
+* PHP 8.2+
+* MySQL
+* Bootstrap
+* Blade Templates
+
+## Installation
+
+```bash
+composer install
+npm install
+cp .env.example .env
+php artisan key:generate
+
+Configure database settings in `.env`, then run:
+Database name: customer_management
+mysql
+
+```bash
+php artisan migrate
+php artisan serve
+```
+
+## API Endpoints
+
+| Method | Endpoint            |
+|        |                     |
+| POST   | /api/customers      |
+| GET    | /api/customers      |
+| GET    | /api/customers/{id} |
+| PUT    | /api/customers/{id} |
+| DELETE | /api/customers/{id} |
+
+
